@@ -1,0 +1,13 @@
+# Ignorer les modules Node locaux
+node_modules
+
+# Ignorer les logs de debug npm
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Ignorer les fichiers système et logs
+.git
+.gitignore
+.dockerignore
+README.md

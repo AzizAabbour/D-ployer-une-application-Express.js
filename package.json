@@ -1,0 +1,19 @@
+{
+  "name": "express-docker-app",
+  "version": "1.0.0",
+  "description": "TP Docker - Déploiement d'une application Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "docker",
+    "node"
+  ],
+  "author": "Aziz",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
